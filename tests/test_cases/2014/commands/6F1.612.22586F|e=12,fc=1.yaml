@@ -1,0 +1,8 @@
+command_id: 6F1.612.22586F|e=12,fc=1
+test_cases:
+- expected_values:
+    X6_EOP: 2.824
+  response: 612F10562586F0B08
+- expected_values:
+    X6_EOP: 3.003
+  response: 612F10562586F0BBB
