@@ -1,0 +1,10 @@
+command_id: 6F1.618.22DA37|e=18,fc=1
+test_cases:
+- expected_values:
+    X6_TIME_D: 17388663
+    X6_TIME_M: 9108
+    X6_TIME_S: 29351
+  response: |-
+    618F1100F62DA370109
+    618F1215477000072A7
+    618F12200002394FFFF

@@ -1,0 +1,14 @@
+command_id: 6F1.612.22400B|e=12,fc=1
+test_cases:
+- expected_values:
+    X6_LAMBDA: 0.96
+  response: |-
+    612F1101162400B01C2
+    612F12101C100600082
+    612F12200000008FFFF
+- expected_values:
+    X6_LAMBDA: 0.96
+  response: |-
+    612F1101162400B0202
+    612F121020300600082
+    612F12200000008FFFF
