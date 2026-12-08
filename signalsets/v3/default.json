@@ -20,21 +20,109 @@
   "signals": [
     {"id": "X6_EOT_6F1", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4436"}, "freq": 30,
+  "signals": [
+    {"id": "X6_4436", "path": "Engine", "fmt": { "len": 16, "max": 65535, "nullmin": 0, "unit": "scalar" }, "name": "Absolute oil pressure"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4506"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2019 },
   "signals": [
     {"id": "X6_OIL_TEMP", "path": "Engine", "fmt": { "len": 8, "max": 200, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4650"}, "freq": 30,
+  "signals": [
+    {"id": "X6_4650", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "nullmin": -47.25, "unit": "celsius" }, "name": "Transmission temperature"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4807"}, "freq": 1,
+  "signals": [
+    {"id": "X6_RPM", "path": "Engine", "fmt": { "len": 16, "max": 8000, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "480B"}, "freq": 1,
+  "signals": [
+    {"id": "X6_PEDAL_POS", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 100, "div": 8192, "sign": true, "unit": "percent" }, "name": "Accelerator pedal position"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A21"}, "freq": 1,
+  "signals": [
+    {"id": "X6_COOLANT_FILT", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "div": 10, "add": -273.15, "sign": true, "unit": "celsius" }, "name": "Coolant temperature, filtered"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AB1"}, "freq": 0.25, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "X6_VSS2", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed", "description": "High resolution vehicle speed."}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B23"}, "freq": 30,
+  "signals": [
+    {"id": "X6_MISFIRE_CNT_1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count, cylinder 1"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B24"}, "freq": 30,
+  "signals": [
+    {"id": "X6_MISFIRE_CNT_4B24", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 2"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B25"}, "freq": 30,
+  "signals": [
+    {"id": "X6_MISFIRE_CNT_4B25", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 3"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B30"}, "freq": 30,
+  "signals": [
+    {"id": "X6_MISFIRE_CNT_4B30", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 4"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B31"}, "freq": 30,
+  "signals": [
+    {"id": "X6_MISFIRE_CNT_4B31", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 5"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B32"}, "freq": 30,
+  "signals": [
+    {"id": "X6_MISFIRE_CNT_4B32", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 6"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5640"}, "freq": 1,
+  "signals": [
+    {"id": "X6_LAMBDA_PROBE", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 4096, "unit": "scalar" }, "name": "Actual lambda from probe"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57C3"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "X6_OIL_TEMP_ALT", "path": "Engine", "fmt": { "len": 16, "max": 200, "div": 10, "unit": "celsius" }, "name": "Engine oil temperature, alternate", "suggestedMetric": "engineOilTemperature"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5805"}, "freq": 5,
+  "signals": [
+    {"id": "X6_ECT_DME", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine coolant temperature"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5816"}, "freq": 1,
+  "signals": [
+    {"id": "X6_LAMBDA_SETPOINT", "path": "Engine", "fmt": { "len": 16, "max": 2, "mul": 16, "div": 65536, "unit": "scalar" }, "name": "Lambda target"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5822"}, "freq": 1,
+  "signals": [
+    {"id": "X6_OIL_TEMP_V2", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -40, "add": -60, "unit": "celsius" }, "name": "Engine oil temperature, variant 2"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "583B"}, "freq": 15,
+  "signals": [
+    {"id": "X6_FUEL_TANK2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel tank level #2"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5853"}, "freq": 30,
+  "signals": [
+    {"id": "X6_IBS_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Battery voltage (battery sensor)"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "586A"}, "freq": 5,
+  "signals": [
+    {"id": "X6_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 30, "div": 50, "sign": true, "unit": "volts" }, "name": "Battery voltage"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "586F"}, "freq": 30, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017], "from": 2019 },
   "signals": [
     {"id": "X6_EOP", "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "bars" }, "name": "Engine oil pressure"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5890"}, "freq": 1,
+  "signals": [
+    {"id": "X6_COOLANT_OUTLET", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -40, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine radiator outlet coolant temperature"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5896"}, "freq": 1,
+  "signals": [
+    {"id": "X6_EGT_BEHIND_CAT", "path": "Engine", "fmt": { "len": 16, "max": 1200, "min": -40, "div": 10, "add": -273.15, "sign": true, "unit": "celsius" }, "name": "Exhaust gas temperature behind main catalyst"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "58DB"}, "freq": 30,
+  "signals": [
+    {"id": "X6_MISFIRE_CNT_TOTAL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Emission-relevant misfires, all cylinders"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "59D4"}, "freq": 1,
+  "signals": [
+    {"id": "X6_IAT_PRE_THROTTLE", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "mul": 3, "div": 128, "add": -273, "sign": true, "unit": "celsius" }, "name": "Intake air temperature before throttle valve"}
   ]},
 { "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "cmd": {"22": "DA12"}, "freq": 30, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
@@ -108,6 +196,16 @@
     {"id": "X6_RL_SPD", "path": "Movement", "fmt": {"bix": 32, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
     {"id": "X6_RR_SPD", "path": "Movement", "fmt": {"bix": 48, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
+{ "hdr": "6F1", "rax": "63A", "eax": "3A", "fcm1": true, "dbg": true, "cmd": {"22": "E5B0"}, "freq": 1,
+  "signals": [
+    {"id": "X6_GEAR_SHIFT_3A", "path": "Transmission", "name": "Shift gear", "description": "Gear selector position. D reads the same in B mode, see DB57. The ECU does not answer while DC charging. Layout and readings from the iX1.", "fmt": {"len": 8, "map": {
+          "5": { "description": "Drive",   "value": "DRIVE" },
+          "6": { "description": "Neutral", "value": "NEUTRAL" },
+          "7": { "description": "Reverse", "value": "REVERSE" },
+          "8": { "description": "Park",    "value": "PARK" }
+        }}
+    }
+  ]},
 { "hdr": "6F1", "rax": "640", "eax": "40", "fcm1": true, "cmd": {"22": "1700"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "X6_ODO_2", "path": "Trips", "fmt": { "len": 32, "max": 1000000, "unit": "kilometers" }, "name": "Odometer variant", "suggestedMetric": "odometer"}
@@ -139,6 +237,14 @@
 { "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "cmd": {"22": "D031"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "X6_GEAR_V2", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear"}
+  ]},
+{ "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "dbg": true, "cmd": {"22": "D107"}, "freq": 0.25,
+  "signals": [
+    {"id": "X6_VSS_63", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "description": "Speedometer vehicle speed Layout and readings from the iX1."}
+  ]},
+{ "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "dbg": true, "cmd": {"22": "D112"}, "freq": 5,
+  "signals": [
+    {"id": "X6_AAT_63", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]}
 ]
 }
