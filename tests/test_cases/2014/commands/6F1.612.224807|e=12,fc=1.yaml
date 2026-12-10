@@ -1,0 +1,32 @@
+command_id: 6F1.612.224807|e=12,fc=1
+test_cases:
+- expected_values:
+    X6_RPM: 1311
+  response: 612F1056248070A3E
+- expected_values:
+    X6_RPM: 1318
+  response: 612F1056248070A4C
+- expected_values:
+    X6_RPM: 1321
+  response: 612F1056248070A52
+- expected_values:
+    X6_RPM: 1323
+  response: 612F1056248070A56
+- expected_values:
+    X6_RPM: 1331
+  response: 612F1056248070A66
+- expected_values:
+    X6_RPM: 2204
+  response: 612F1056248071138
+- expected_values:
+    X6_RPM: 2316
+  response: 612F1056248071218
+- expected_values:
+    X6_RPM: 2625
+  response: 612F1056248071482
+- expected_values:
+    X6_RPM: 2841
+  response: 612F1056248071632
+- expected_values:
+    X6_RPM: 3151
+  response: 612F105624807189E

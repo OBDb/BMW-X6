@@ -11,4 +11,4 @@ test_cases:
   response: 612F10562450608F9
 - expected_values:
     X6_OIL_TEMP: 23
-  response: 612F10562450617C7
+  response: 612F10562450617BB

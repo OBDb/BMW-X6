@@ -4,5 +4,5 @@ test_cases:
     X6_EOT_6F1: 48
   response: 612F1056244020060
 - expected_values:
-    X6_EOT_6F1: 68.5
-  response: 612F1056244020089
+    X6_EOT_6F1: 88
+  response: 612F10562440200B0
