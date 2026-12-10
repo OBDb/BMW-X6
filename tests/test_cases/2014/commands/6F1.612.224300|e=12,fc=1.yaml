@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     X6_ET_8: 71.25
   response: 612F1046243009F
+- expected_values:
+    X6_ET_8: 96
+  response: 612F104624300C0
