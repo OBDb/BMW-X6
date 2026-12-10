@@ -1,6 +1,24 @@
 command_id: 6F1.612.22400B|e=12,fc=1
 test_cases:
 - expected_values:
+    X6_LAMBDA: 0.16
+  response: |-
+    612F1101162400B00EE
+    612F12100EF00100096
+    612F12200000008FFFF
+- expected_values:
+    X6_LAMBDA: 0
+  response: |-
+    612F1101162400B00F3
+    612F12100F600000096
+    612F12200000008FFFF
+- expected_values:
+    X6_LAMBDA: 0.64
+  response: |-
+    612F1101162400B00FC
+    612F12100F900400096
+    612F12200000008FFFF
+- expected_values:
     X6_LAMBDA: 0.96
   response: |-
     612F1101162400B01C2
@@ -11,4 +29,16 @@ test_cases:
   response: |-
     612F1101162400B0202
     612F121020300600082
+    612F12200000008FFFF
+- expected_values:
+    X6_LAMBDA: 0.16
+  response: |-
+    612F1101162400B020A
+    612F121020301100093
+    612F12200000008FFFF
+- expected_values:
+    X6_LAMBDA: 0.8
+  response: |-
+    612F1101162400B0248
+    612F121024B00500094
     612F12200000008FFFF

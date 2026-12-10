@@ -1,0 +1,32 @@
+command_id: 6F1.612.22586A|e=12,fc=1
+test_cases:
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A8064
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A894C
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A89C0
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A8A18
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A8A6C
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A8D28
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A8D68
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A8D6C
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A8D78
+- expected_values:
+    X6_BATTERY_V: 0
+  response: 612F10562586A8DBC

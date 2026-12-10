@@ -1,0 +1,32 @@
+command_id: 6F1.612.225822|e=12,fc=1
+test_cases:
+- expected_values:
+    X6_OIL_TEMP_V2: 66
+  response: 612F1046258227E
+- expected_values:
+    X6_OIL_TEMP_V2: 67
+  response: 612F1046258227F
+- expected_values:
+    X6_OIL_TEMP_V2: 68
+  response: 612F10462582280
+- expected_values:
+    X6_OIL_TEMP_V2: 70
+  response: 612F10462582282
+- expected_values:
+    X6_OIL_TEMP_V2: 72
+  response: 612F10462582284
+- expected_values:
+    X6_OIL_TEMP_V2: 73
+  response: 612F10462582285
+- expected_values:
+    X6_OIL_TEMP_V2: 75
+  response: 612F10462582287
+- expected_values:
+    X6_OIL_TEMP_V2: 78
+  response: 612F1046258228A
+- expected_values:
+    X6_OIL_TEMP_V2: 80
+  response: 612F1046258228C
+- expected_values:
+    X6_OIL_TEMP_V2: 83
+  response: 612F1046258228F
