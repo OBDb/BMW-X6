@@ -15,3 +15,8 @@ test_cases:
   response: |-
     618F1100762DA230000
     618F1218FC1FFFFFFFF
+- expected_values:
+    X6_ODO_LOWRES: 294424
+  response: |-
+    618F1100762DA230000
+    618F1218FC3FFFFFFFF
