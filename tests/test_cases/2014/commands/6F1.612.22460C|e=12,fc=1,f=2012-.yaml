@@ -4,14 +4,5 @@ test_cases:
     X6_BAT_V_RECORDED: 12.56374
   response: 612F10562460C0217
 - expected_values:
-    X6_BAT_V_RECORDED: 12.61071
-  response: 612F10562460C0219
-- expected_values:
-    X6_BAT_V_RECORDED: 12.84555
-  response: 612F10562460C0223
-- expected_values:
-    X6_BAT_V_RECORDED: 13.15084
-  response: 612F10562460C0230
-- expected_values:
-    X6_BAT_V_RECORDED: 14.01973
-  response: 612F10562460C0255
+    X6_BAT_V_RECORDED: 15.28785
+  response: 612F10562460C028B

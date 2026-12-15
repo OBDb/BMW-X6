@@ -4,8 +4,5 @@ test_cases:
     X6_FUEL_MASS_FLOW: 0
   response: 612F1056245210000
 - expected_values:
-    X6_FUEL_MASS_FLOW: 1.5
-  response: 612F105624521000F
-- expected_values:
-    X6_FUEL_MASS_FLOW: 2.3
-  response: 612F1056245210017
+    X6_FUEL_MASS_FLOW: 6.6
+  response: 612F1056245210042

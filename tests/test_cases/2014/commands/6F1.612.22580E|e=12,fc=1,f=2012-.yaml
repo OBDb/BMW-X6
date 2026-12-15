@@ -4,8 +4,5 @@ test_cases:
     X6_FIRING_ANG_CYL_1: 0
   response: 612F10462580E00
 - expected_values:
-    X6_FIRING_ANG_CYL_1: 6
-  response: 612F10462580E08
-- expected_values:
-    X6_FIRING_ANG_CYL_1: -6
-  response: 612F10462580EF8
+    X6_FIRING_ANG_CYL_1: -2.25
+  response: 612F10462580EFD

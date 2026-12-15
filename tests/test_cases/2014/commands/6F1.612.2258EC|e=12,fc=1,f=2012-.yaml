@@ -1,17 +1,8 @@
 command_id: 6F1.612.2258EC|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
-    X6_ELECTRONICS_T_ELEC: 90
-  response: 612F1046258EC8C
-- expected_values:
-    X6_ELECTRONICS_T_ELEC: 92
-  response: 612F1046258EC8E
-- expected_values:
-    X6_ELECTRONICS_T_ELEC: 93
-  response: 612F1046258EC8F
-- expected_values:
-    X6_ELECTRONICS_T_ELEC: 96
-  response: 612F1046258EC92
+    X6_ELECTRONICS_T_ELEC: 76
+  response: 612F1046258EC7E
 - expected_values:
     X6_ELECTRONICS_T_ELEC: 99
   response: 612F1046258EC95

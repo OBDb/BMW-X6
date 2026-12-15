@@ -4,5 +4,26 @@ test_cases:
     X6_MASS_FLOW_TANK: 0
   response: 612F10562584D0000
 - expected_values:
+    X6_MASS_FLOW_TANK: 0.55156
+  response: 612F10562584D0584
+- expected_values:
+    X6_MASS_FLOW_TANK: 0.55898
+  response: 612F10562584D0597
+- expected_values:
+    X6_MASS_FLOW_TANK: 0.56367
+  response: 612F10562584D05A3
+- expected_values:
+    X6_MASS_FLOW_TANK: 0.56523
+  response: 612F10562584D05A7
+- expected_values:
+    X6_MASS_FLOW_TANK: 0.56875
+  response: 612F10562584D05B0
+- expected_values:
     X6_MASS_FLOW_TANK: 0.58125
   response: 612F10562584D05D0
+- expected_values:
+    X6_MASS_FLOW_TANK: 1.21172
+  response: 612F10562584D0C1E
+- expected_values:
+    X6_MASS_FLOW_TANK: 1.47227
+  response: 612F10562584D0EB9

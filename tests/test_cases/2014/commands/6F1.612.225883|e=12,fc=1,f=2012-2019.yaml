@@ -4,11 +4,11 @@ test_cases:
     X6_REFERENCE_LEVEL: 0.25917
   response: 612F1056258830D45
 - expected_values:
+    X6_REFERENCE_LEVEL: 0.27314
+  response: 612F1056258830DFC
+- expected_values:
     X6_REFERENCE_LEVEL: 0.27428
   response: 612F1056258830E0B
-- expected_values:
-    X6_REFERENCE_LEVEL: 0.31487
-  response: 612F105625883101F
 - expected_values:
     X6_REFERENCE_LEVEL: 1.24804
   response: 612F1056258833FE6

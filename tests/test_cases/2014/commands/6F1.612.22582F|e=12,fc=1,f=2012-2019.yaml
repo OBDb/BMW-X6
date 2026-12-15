@@ -4,8 +4,5 @@ test_cases:
     X6_EXH_GAS_T_AFTER_CAT: -50
   response: 612F10462582F00
 - expected_values:
-    X6_EXH_GAS_T_AFTER_CAT: 505
-  response: 612F10462582F6F
-- expected_values:
     X6_EXH_GAS_T_AFTER_CAT: 535
   response: 612F10462582F75

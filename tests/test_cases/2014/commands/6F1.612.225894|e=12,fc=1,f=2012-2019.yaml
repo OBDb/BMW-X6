@@ -1,14 +1,14 @@
 command_id: 6F1.612.225894|e=12,fc=1,f=2012-2019
 test_cases:
 - expected_values:
-    X6_V_KNOCK_CYL_2: 0.28603
-  response: 612F1056258940EA5
+    X6_V_KNOCK_CYL_2: 0.27146
+  response: 612F1056258940DE6
 - expected_values:
     X6_V_KNOCK_CYL_2: 0.29236
   response: 612F1056258940EF8
 - expected_values:
-    X6_V_KNOCK_CYL_2: 0.45762
-  response: 612F105625894176E
+    X6_V_KNOCK_CYL_2: 0.43069
+  response: 612F105625894160D
 - expected_values:
     X6_V_KNOCK_CYL_2: 1.24804
   response: 612F1056258943FE6

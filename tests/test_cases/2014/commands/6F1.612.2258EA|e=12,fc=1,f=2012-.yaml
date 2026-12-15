@@ -4,8 +4,26 @@ test_cases:
     X6_ACT_SPD_ELEC_WATER: 0
   response: 612F1046258EA00
 - expected_values:
+    X6_ACT_SPD_ELEC_WATER: 48
+  response: 612F1046258EA30
+- expected_values:
+    X6_ACT_SPD_ELEC_WATER: 49
+  response: 612F1046258EA31
+- expected_values:
+    X6_ACT_SPD_ELEC_WATER: 57
+  response: 612F1046258EA39
+- expected_values:
+    X6_ACT_SPD_ELEC_WATER: 61
+  response: 612F1046258EA3D
+- expected_values:
+    X6_ACT_SPD_ELEC_WATER: 63
+  response: 612F1046258EA3F
+- expected_values:
     X6_ACT_SPD_ELEC_WATER: 75
   response: 612F1046258EA4B
 - expected_values:
     X6_ACT_SPD_ELEC_WATER: 96
   response: 612F1046258EA60
+- expected_values:
+    X6_ACT_SPD_ELEC_WATER: 116
+  response: 612F1046258EA74

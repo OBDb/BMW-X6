@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     X6_ACT_GEAR: 1
   response: 612F10462588101
+- expected_values:
+    X6_ACT_GEAR: 2
+  response: 612F10462588102
+- expected_values:
+    X6_ACT_GEAR: 3
+  response: 612F10462588103

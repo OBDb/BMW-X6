@@ -4,5 +4,20 @@ test_cases:
     X6_V_BEHIND_VVT_MOTOR: 12.5
   response: 612F1046258CD7D
 - expected_values:
+    X6_V_BEHIND_VVT_MOTOR: 12.6
+  response: 612F1046258CD7E
+- expected_values:
     X6_V_BEHIND_VVT_MOTOR: 14
   response: 612F1046258CD8C
+- expected_values:
+    X6_V_BEHIND_VVT_MOTOR: 14.8
+  response: 612F1046258CD94
+- expected_values:
+    X6_V_BEHIND_VVT_MOTOR: 14.9
+  response: 612F1046258CD95
+- expected_values:
+    X6_V_BEHIND_VVT_MOTOR: 15.1
+  response: 612F1046258CD97
+- expected_values:
+    X6_V_BEHIND_VVT_MOTOR: 15.2
+  response: 612F1046258CD98

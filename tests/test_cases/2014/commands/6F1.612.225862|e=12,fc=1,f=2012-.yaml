@@ -4,8 +4,29 @@ test_cases:
     X6_TGT_OIL_P: 0
   response: 612F1056258620000
 - expected_values:
+    X6_TGT_OIL_P: 258.2
+  response: 612F1056258620A16
+- expected_values:
     X6_TGT_OIL_P: 258.3
   response: 612F1056258620A17
 - expected_values:
+    X6_TGT_OIL_P: 258.9
+  response: 612F1056258620A1D
+- expected_values:
+    X6_TGT_OIL_P: 263.9
+  response: 612F1056258620A4F
+- expected_values:
+    X6_TGT_OIL_P: 267.2
+  response: 612F1056258620A70
+- expected_values:
+    X6_TGT_OIL_P: 269.4
+  response: 612F1056258620A86
+- expected_values:
     X6_TGT_OIL_P: 273.1
   response: 612F1056258620AAB
+- expected_values:
+    X6_TGT_OIL_P: 275
+  response: 612F1056258620ABE
+- expected_values:
+    X6_TGT_OIL_P: 522.1
+  response: 612F1056258621465

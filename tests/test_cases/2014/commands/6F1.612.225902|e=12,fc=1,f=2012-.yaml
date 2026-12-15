@@ -4,11 +4,8 @@ test_cases:
     X6_FILTERED_SPARK_5: 0
   response: 612F1056259020000
 - expected_values:
-    X6_FILTERED_SPARK_5: 0.988
-  response: 612F10562590203DC
+    X6_FILTERED_SPARK_5: 1.017
+  response: 612F10562590203F9
 - expected_values:
-    X6_FILTERED_SPARK_5: 1.078
-  response: 612F1056259020436
-- expected_values:
-    X6_FILTERED_SPARK_5: 1.164
-  response: 612F105625902048C
+    X6_FILTERED_SPARK_5: 1.371
+  response: 612F105625902055B

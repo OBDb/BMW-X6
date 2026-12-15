@@ -4,8 +4,8 @@ test_cases:
     X6_V_KNOCK_CYL_4_SLAVE_8: 0.17571
   response: 612F10562588808FF
 - expected_values:
-    X6_V_KNOCK_CYL_4_SLAVE_8: 0.21241
-  response: 612F1056258880AE0
+    X6_V_KNOCK_CYL_4_SLAVE_8: 0.25841
+  response: 612F1056258880D3B
 - expected_values:
     X6_V_KNOCK_CYL_4_SLAVE_8: 1.24804
   response: 612F1056258883FE6

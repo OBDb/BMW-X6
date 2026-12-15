@@ -4,8 +4,8 @@ test_cases:
     X6_ACT_ECCENTRIC_ANG: 26.6
   response: 612F1056258A2010A
 - expected_values:
-    X6_ACT_ECCENTRIC_ANG: 36.1
-  response: 612F1056258A20169
+    X6_ACT_ECCENTRIC_ANG: 171.5
+  response: 612F1056258A206B3
 - expected_values:
     X6_ACT_ECCENTRIC_ANG: 190.2
   response: 612F1056258A2076E

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X6_VARIABLE_VLV_TIM_CURRENT: 0
   response: 612F1046258F700
+- expected_values:
+    X6_VARIABLE_VLV_TIM_CURRENT: 8
+  response: 612F1046258F708

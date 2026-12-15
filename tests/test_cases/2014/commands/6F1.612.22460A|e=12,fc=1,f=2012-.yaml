@@ -4,14 +4,5 @@ test_cases:
     X6_CURRENT_BAT_V: 12.54
   response: 612F10562460A0344
 - expected_values:
-    X6_CURRENT_BAT_V: 12.555
-  response: 612F10562460A0345
-- expected_values:
-    X6_CURRENT_BAT_V: 12.57
-  response: 612F10562460A0346
-- expected_values:
-    X6_CURRENT_BAT_V: 13.05
-  response: 612F10562460A0366
-- expected_values:
-    X6_CURRENT_BAT_V: 14.04
-  response: 612F10562460A03A8
+    X6_CURRENT_BAT_V: 15.21
+  response: 612F10562460A03F6

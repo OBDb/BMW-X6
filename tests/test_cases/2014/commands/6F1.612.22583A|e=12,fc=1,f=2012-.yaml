@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X6_IAT_START: 42.75
   response: 612F10462583A79
+- expected_values:
+    X6_IAT_START: 49.5
+  response: 612F10462583A82

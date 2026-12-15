@@ -1,11 +1,11 @@
 command_id: 6F1.612.22589E|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
-    X6_TGT_ECCENTRIC_ANG_VVT: 31.3
-  response: 612F10562589E0139
+    X6_TGT_ECCENTRIC_ANG_VVT: 29.5
+  response: 612F10562589E0127
 - expected_values:
-    X6_TGT_ECCENTRIC_ANG_VVT: 34.2
-  response: 612F10562589E0156
+    X6_TGT_ECCENTRIC_ANG_VVT: 142.6
+  response: 612F10562589E0592
 - expected_values:
     X6_TGT_ECCENTRIC_ANG_VVT: 189.9
   response: 612F10562589E076B

@@ -4,11 +4,5 @@ test_cases:
     X6_REL_TQ_MIS_DETECTION: 0
   response: 612F10462583800
 - expected_values:
-    X6_REL_TQ_MIS_DETECTION: 4.6875
-  response: 612F1046258380C
-- expected_values:
-    X6_REL_TQ_MIS_DETECTION: 8.59375
-  response: 612F10462583816
-- expected_values:
-    X6_REL_TQ_MIS_DETECTION: 10.15625
-  response: 612F1046258381A
+    X6_REL_TQ_MIS_DETECTION: 16.79688
+  response: 612F1046258382B

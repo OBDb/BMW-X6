@@ -6,3 +6,18 @@ test_cases:
 - expected_values:
     X6_AIR_MASS_FLOW_12: 16
   response: 612F10462581804
+- expected_values:
+    X6_AIR_MASS_FLOW_12: 20
+  response: 612F10462581805
+- expected_values:
+    X6_AIR_MASS_FLOW_12: 24
+  response: 612F10462581806
+- expected_values:
+    X6_AIR_MASS_FLOW_12: 36
+  response: 612F10462581809
+- expected_values:
+    X6_AIR_MASS_FLOW_12: 88
+  response: 612F10462581816
+- expected_values:
+    X6_AIR_MASS_FLOW_12: 172
+  response: 612F1046258182B

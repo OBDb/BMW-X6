@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     X6_RAW_SENS: 240
   response: 612F10562440600F0
+- expected_values:
+    X6_RAW_SENS: 243
+  response: 612F10562440600F3
+- expected_values:
+    X6_RAW_SENS: 244
+  response: 612F10562440600F4
+- expected_values:
+    X6_RAW_SENS: 245
+  response: 612F10562440600F5
+- expected_values:
+    X6_RAW_SENS: 246
+  response: 612F10562440600F6

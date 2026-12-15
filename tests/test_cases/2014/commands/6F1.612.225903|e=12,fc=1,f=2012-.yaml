@@ -4,8 +4,29 @@ test_cases:
     X6_FILTERED_SPARK_6: 0
   response: 612F1056259030000
 - expected_values:
+    X6_FILTERED_SPARK_6: 0.682
+  response: 612F10562590302AA
+- expected_values:
+    X6_FILTERED_SPARK_6: 1.027
+  response: 612F1056259030403
+- expected_values:
+    X6_FILTERED_SPARK_6: 1.107
+  response: 612F1056259030453
+- expected_values:
+    X6_FILTERED_SPARK_6: 1.109
+  response: 612F1056259030455
+- expected_values:
+    X6_FILTERED_SPARK_6: 1.167
+  response: 612F105625903048F
+- expected_values:
     X6_FILTERED_SPARK_6: 1.18
   response: 612F105625903049C
 - expected_values:
+    X6_FILTERED_SPARK_6: 1.181
+  response: 612F105625903049D
+- expected_values:
     X6_FILTERED_SPARK_6: 1.235
   response: 612F10562590304D3
+- expected_values:
+    X6_FILTERED_SPARK_6: 1.475
+  response: 612F10562590305C3

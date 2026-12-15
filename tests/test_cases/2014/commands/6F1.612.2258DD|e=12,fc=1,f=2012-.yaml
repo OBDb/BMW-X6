@@ -4,11 +4,8 @@ test_cases:
     X6_BOOST_P_RAW: 0
   response: 612F1056258DD0000
 - expected_values:
-    X6_BOOST_P_RAW: 102.80469
-  response: 612F1056258DD3367
+    X6_BOOST_P_RAW: 103.88281
+  response: 612F1056258DD33F1
 - expected_values:
-    X6_BOOST_P_RAW: 103.07031
-  response: 612F1056258DD3389
-- expected_values:
-    X6_BOOST_P_RAW: 103.51562
-  response: 612F1056258DD33C2
+    X6_BOOST_P_RAW: 109.72656
+  response: 612F1056258DD36DD

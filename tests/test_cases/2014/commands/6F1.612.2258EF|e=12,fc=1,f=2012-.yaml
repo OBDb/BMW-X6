@@ -1,17 +1,14 @@
 command_id: 6F1.612.2258EF|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
-    X6_FILTERED_RAIL_P_ACT: 72.15
-  response: 612F1056258EF385E
+    X6_FILTERED_RAIL_P_ACT: 68.72
+  response: 612F1056258EF35B0
 - expected_values:
-    X6_FILTERED_RAIL_P_ACT: 81.46
-  response: 612F1056258EF3FA4
+    X6_FILTERED_RAIL_P_ACT: 70.375
+  response: 612F1056258EF36FB
 - expected_values:
-    X6_FILTERED_RAIL_P_ACT: 92.51
-  response: 612F1056258EF4846
+    X6_FILTERED_RAIL_P_ACT: 70.575
+  response: 612F1056258EF3723
 - expected_values:
-    X6_FILTERED_RAIL_P_ACT: 101.77
-  response: 612F1056258EF4F82
-- expected_values:
-    X6_FILTERED_RAIL_P_ACT: 126.275
-  response: 612F1056258EF62A7
+    X6_FILTERED_RAIL_P_ACT: 187.16
+  response: 612F1056258EF9238

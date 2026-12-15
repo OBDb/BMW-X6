@@ -1,14 +1,11 @@
 command_id: 6F1.612.22460E|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
-    X6_DIST_STARTING: 50.072
-  response: 612F10562460E928E
+    X6_DIST_STARTING: 49.136
+  response: 612F10562460E91A4
 - expected_values:
-    X6_DIST_STARTING: 50.28
-  response: 612F10562460E92C2
+    X6_DIST_STARTING: 49.456
+  response: 612F10562460E91F4
 - expected_values:
-    X6_DIST_STARTING: 50.296
-  response: 612F10562460E92C6
-- expected_values:
-    X6_DIST_STARTING: 50.348
-  response: 612F10562460E92D3
+    X6_DIST_STARTING: 49.52
+  response: 612F10562460E9204

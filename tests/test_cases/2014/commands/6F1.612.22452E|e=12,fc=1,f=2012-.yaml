@@ -4,8 +4,8 @@ test_cases:
     X6_ACT_INT_SPREAD: 0
   response: 612F10562452E0000
 - expected_values:
-    X6_ACT_INT_SPREAD: 100.4
-  response: 612F10562452E03EC
+    X6_ACT_INT_SPREAD: 101.6
+  response: 612F10562452E03F8
 - expected_values:
     X6_ACT_INT_SPREAD: 104
   response: 612F10562452E0410

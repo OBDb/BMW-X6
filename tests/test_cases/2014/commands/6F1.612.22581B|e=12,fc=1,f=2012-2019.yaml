@@ -4,8 +4,29 @@ test_cases:
     X6_TGT_CAM_INLET: 0
   response: 612F10562581B0000
 - expected_values:
+    X6_TGT_CAM_INLET: -63.20312
+  response: 612F10562581BE066
+- expected_values:
     X6_TGT_CAM_INLET: -32
   response: 612F10562581BF000
 - expected_values:
+    X6_TGT_CAM_INLET: -23.20312
+  response: 612F10562581BF466
+- expected_values:
+    X6_TGT_CAM_INLET: -22.40625
+  response: 612F10562581BF4CC
+- expected_values:
     X6_TGT_CAM_INLET: -21.60156
   response: 612F10562581BF533
+- expected_values:
+    X6_TGT_CAM_INLET: -20.80469
+  response: 612F10562581BF599
+- expected_values:
+    X6_TGT_CAM_INLET: -20
+  response: 612F10562581BF600
+- expected_values:
+    X6_TGT_CAM_INLET: -16
+  response: 612F10562581BF800
+- expected_values:
+    X6_TGT_CAM_INLET: -13.60156
+  response: 612F10562581BF933

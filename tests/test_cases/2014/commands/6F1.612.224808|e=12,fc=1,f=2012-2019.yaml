@@ -4,6 +4,18 @@ test_cases:
     X6_TGT_IDLE_SPD: 720
   response: 612F1056248080B40
 - expected_values:
+    X6_TGT_IDLE_SPD: 833
+  response: 612F1056248080D04
+- expected_values:
+    X6_TGT_IDLE_SPD: 937.25
+  response: 612F1056248080EA5
+- expected_values:
+    X6_TGT_IDLE_SPD: 946.25
+  response: 612F1056248080EC9
+- expected_values:
+    X6_TGT_IDLE_SPD: 993.75
+  response: 612F1056248080F87
+- expected_values:
     X6_TGT_IDLE_SPD: 1100
   response: 612F1056248081130
 - expected_values:

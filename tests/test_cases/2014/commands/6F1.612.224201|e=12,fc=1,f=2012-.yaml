@@ -1,8 +1,29 @@
 command_id: 6F1.612.224201|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    X6_AMBIENT_P: 102.40625
+  response: 612F1056242016668
+- expected_values:
+    X6_AMBIENT_P: 102.44922
+  response: 612F1056242016673
+- expected_values:
+    X6_AMBIENT_P: 102.48047
+  response: 612F105624201667B
+- expected_values:
+    X6_AMBIENT_P: 102.52344
+  response: 612F1056242016686
+- expected_values:
+    X6_AMBIENT_P: 102.53125
+  response: 612F1056242016688
+- expected_values:
     X6_AMBIENT_P: 102.53516
   response: 612F1056242016689
+- expected_values:
+    X6_AMBIENT_P: 102.66406
+  response: 612F10562420166AA
+- expected_values:
+    X6_AMBIENT_P: 102.6875
+  response: 612F10562420166B0
 - expected_values:
     X6_AMBIENT_P: 102.92969
   response: 612F10562420166EE

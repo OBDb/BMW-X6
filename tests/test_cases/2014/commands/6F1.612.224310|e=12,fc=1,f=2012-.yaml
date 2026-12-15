@@ -4,5 +4,8 @@ test_cases:
     X6_TGT_ECT: 0
   response: 612F1056243100000
 - expected_values:
+    X6_TGT_ECT: 106
+  response: 612F1056243102968
+- expected_values:
     X6_TGT_ECT: 109
   response: 612F1056243102A94

@@ -7,8 +7,17 @@ test_cases:
     X6_TQ_CONS_CONV_VIA_CAN: 0.19531
   response: 612F10562582B0080
 - expected_values:
+    X6_TQ_CONS_CONV_VIA_CAN: 0.29297
+  response: 612F10562582B00C0
+- expected_values:
     X6_TQ_CONS_CONV_VIA_CAN: 1.17188
   response: 612F10562582B0300
+- expected_values:
+    X6_TQ_CONS_CONV_VIA_CAN: 1.36719
+  response: 612F10562582B0380
+- expected_values:
+    X6_TQ_CONS_CONV_VIA_CAN: 1.66016
+  response: 612F10562582B0440
 - expected_values:
     X6_TQ_CONS_CONV_VIA_CAN: 2.24609
   response: 612F10562582B05C0

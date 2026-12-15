@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X6_AAT_12_2: 11.25
   response: 612F1046258174F
+- expected_values:
+    X6_AAT_12_2: 12
+  response: 612F10462581750

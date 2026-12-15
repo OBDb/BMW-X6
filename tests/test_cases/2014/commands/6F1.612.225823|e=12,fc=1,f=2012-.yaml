@@ -1,6 +1,9 @@
 command_id: 6F1.612.225823|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    X6_SHUTDOWN_TIME: 32
+  response: 612F1056258230020
+- expected_values:
     X6_SHUTDOWN_TIME: 45
   response: 612F105625823002D
 - expected_values:
@@ -9,3 +12,9 @@ test_cases:
 - expected_values:
     X6_SHUTDOWN_TIME: 201
   response: 612F10562582300C9
+- expected_values:
+    X6_SHUTDOWN_TIME: 1170
+  response: 612F1056258230492
+- expected_values:
+    X6_SHUTDOWN_TIME: 3247
+  response: 612F1056258230CAF

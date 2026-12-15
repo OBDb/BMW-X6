@@ -4,11 +4,8 @@ test_cases:
     X6_INLET_T_OIL_P: 0
   response: 612F1056244200000
 - expected_values:
+    X6_INLET_T_OIL_P: 99.3
+  response: 612F10562442003E1
+- expected_values:
     X6_INLET_T_OIL_P: 103.4
   response: 612F105624420040A
-- expected_values:
-    X6_INLET_T_OIL_P: 105.5
-  response: 612F105624420041F
-- expected_values:
-    X6_INLET_T_OIL_P: 106.5
-  response: 612F1056244200429
