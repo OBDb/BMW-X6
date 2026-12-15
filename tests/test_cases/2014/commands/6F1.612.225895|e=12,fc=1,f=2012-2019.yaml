@@ -1,8 +1,11 @@
 command_id: 6F1.612.225895|e=12,fc=1,f=2012-2019
 test_cases:
 - expected_values:
-    X6_V_KNOCK_CYL_5: 0.2266
-  response: 612F1056258950B9A
+    X6_V_KNOCK_CYL_5: 0.20958
+  response: 612F1056258950ABB
+- expected_values:
+    X6_V_KNOCK_CYL_5: 0.25338
+  response: 612F1056258950CF9
 - expected_values:
     X6_V_KNOCK_CYL_5: 0.25475
   response: 612F1056258950D0B

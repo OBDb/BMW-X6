@@ -7,5 +7,5 @@ test_cases:
     X6_AIR_MASS_METER_FLOW: 24.8
   response: 612F10562581200F8
 - expected_values:
-    X6_AIR_MASS_METER_FLOW: 62.2
-  response: 612F105625812026E
+    X6_AIR_MASS_METER_FLOW: 152.3
+  response: 612F10562581205F3

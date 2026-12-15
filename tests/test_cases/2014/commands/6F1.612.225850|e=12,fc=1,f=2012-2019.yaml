@@ -4,11 +4,5 @@ test_cases:
     X6_SIG_V_ECT_SENS: 0.58105
   response: 612F1056258500077
 - expected_values:
-    X6_SIG_V_ECT_SENS: 0.62012
-  response: 612F105625850007F
-- expected_values:
-    X6_SIG_V_ECT_SENS: 0.62988
-  response: 612F1056258500081
-- expected_values:
-    X6_SIG_V_ECT_SENS: 0.65918
-  response: 612F1056258500087
+    X6_SIG_V_ECT_SENS: 1.06445
+  response: 612F10562585000DA

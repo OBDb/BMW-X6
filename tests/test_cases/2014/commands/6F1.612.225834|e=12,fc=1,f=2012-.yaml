@@ -1,5 +1,11 @@
 command_id: 6F1.612.225834|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    X6_AMBIENT_P_SENS: 102.28516
+  response: 612F1056258346649
+- expected_values:
+    X6_AMBIENT_P_SENS: 102.41016
+  response: 612F1056258346669
+- expected_values:
     X6_AMBIENT_P_SENS: 102.53516
   response: 612F1056258346689

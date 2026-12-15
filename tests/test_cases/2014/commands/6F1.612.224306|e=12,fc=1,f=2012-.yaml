@@ -4,8 +4,26 @@ test_cases:
     X6_CONFIRMED_TGT_SPD: 0
   response: 612F10462430600
 - expected_values:
+    X6_CONFIRMED_TGT_SPD: 48
+  response: 612F10462430630
+- expected_values:
+    X6_CONFIRMED_TGT_SPD: 51
+  response: 612F10462430633
+- expected_values:
+    X6_CONFIRMED_TGT_SPD: 61
+  response: 612F1046243063D
+- expected_values:
+    X6_CONFIRMED_TGT_SPD: 63
+  response: 612F1046243063F
+- expected_values:
     X6_CONFIRMED_TGT_SPD: 69
   response: 612F10462430645
 - expected_values:
     X6_CONFIRMED_TGT_SPD: 90
   response: 612F1046243065A
+- expected_values:
+    X6_CONFIRMED_TGT_SPD: 91
+  response: 612F1046243065B
+- expected_values:
+    X6_CONFIRMED_TGT_SPD: 255
+  response: 612F104624306FF

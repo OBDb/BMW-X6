@@ -4,8 +4,8 @@ test_cases:
     X6_GEN_CURRENT: 0
   response: 612F1056246040000
 - expected_values:
-    X6_GEN_CURRENT: 50.125
-  response: 612F1056246040191
+    X6_GEN_CURRENT: 62.875
+  response: 612F10562460401F7
 - expected_values:
-    X6_GEN_CURRENT: 53.25
-  response: 612F10562460401AA
+    X6_GEN_CURRENT: 65.25
+  response: 612F105624604020A

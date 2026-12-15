@@ -4,8 +4,23 @@ test_cases:
     X6_CERAMIC_T_WIDE_RANGE: -273
   response: 612F10562588C0000
 - expected_values:
+    X6_CERAMIC_T_WIDE_RANGE: 565.13907
+  response: 612F10562588C8BB7
+- expected_values:
+    X6_CERAMIC_T_WIDE_RANGE: 782.77969
+  response: 612F10562588CAFFD
+- expected_values:
+    X6_CERAMIC_T_WIDE_RANGE: 784.23282
+  response: 612F10562588CB03B
+- expected_values:
     X6_CERAMIC_T_WIDE_RANGE: 785.17032
   response: 612F10562588CB063
 - expected_values:
     X6_CERAMIC_T_WIDE_RANGE: 785.28751
   response: 612F10562588CB068
+- expected_values:
+    X6_CERAMIC_T_WIDE_RANGE: 785.73282
+  response: 612F10562588CB07B
+- expected_values:
+    X6_CERAMIC_T_WIDE_RANGE: 785.87344
+  response: 612F10562588CB081

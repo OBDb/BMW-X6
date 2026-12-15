@@ -4,6 +4,27 @@ test_cases:
     X6_SENS_RAW_OIL_T: 0
   response: 612F1056244070000
 - expected_values:
+    X6_SENS_RAW_OIL_T: 130
+  response: 612F1056244070082
+- expected_values:
+    X6_SENS_RAW_OIL_T: 132
+  response: 612F1056244070084
+- expected_values:
+    X6_SENS_RAW_OIL_T: 133
+  response: 612F1056244070085
+- expected_values:
+    X6_SENS_RAW_OIL_T: 134
+  response: 612F1056244070086
+- expected_values:
+    X6_SENS_RAW_OIL_T: 138
+  response: 612F105624407008A
+- expected_values:
+    X6_SENS_RAW_OIL_T: 143
+  response: 612F105624407008F
+- expected_values:
+    X6_SENS_RAW_OIL_T: 149
+  response: 612F1056244070095
+- expected_values:
     X6_SENS_RAW_OIL_T: 167
   response: 612F10562440700A7
 - expected_values:

@@ -4,6 +4,24 @@ test_cases:
     X6_VEH_LATERAL_ACCEL: 0.15
   response: 612F1056248120060
 - expected_values:
+    X6_VEH_LATERAL_ACCEL: 0.2
+  response: 612F1056248120080
+- expected_values:
+    X6_VEH_LATERAL_ACCEL: 0.35
+  response: 612F10562481200E0
+- expected_values:
+    X6_VEH_LATERAL_ACCEL: -0.675
+  response: 612F105624812FE50
+- expected_values:
+    X6_VEH_LATERAL_ACCEL: -0.375
+  response: 612F105624812FF10
+- expected_values:
+    X6_VEH_LATERAL_ACCEL: -0.225
+  response: 612F105624812FF70
+- expected_values:
+    X6_VEH_LATERAL_ACCEL: -0.175
+  response: 612F105624812FF90
+- expected_values:
     X6_VEH_LATERAL_ACCEL: -0.075
   response: 612F105624812FFD0
 - expected_values:

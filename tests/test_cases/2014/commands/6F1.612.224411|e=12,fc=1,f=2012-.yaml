@@ -4,5 +4,8 @@ test_cases:
     X6_REMAINING_DIST: 0
   response: 612F1056244110000
 - expected_values:
+    X6_REMAINING_DIST: 22910
+  response: 612F10562441108F3
+- expected_values:
     X6_REMAINING_DIST: 22920
   response: 612F10562441108F4

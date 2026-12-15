@@ -4,8 +4,8 @@ test_cases:
     X6_TGT_V_VVT_POS: 0
   response: 612F1056258F60000
 - expected_values:
-    X6_TGT_V_VVT_POS: 0.63203
-  response: 612F1056258F60329
+    X6_TGT_V_VVT_POS: 0.38125
+  response: 612F1056258F601E8
 - expected_values:
-    X6_TGT_V_VVT_POS: 0.94531
-  response: 612F1056258F604BA
+    X6_TGT_V_VVT_POS: 2.09688
+  response: 612F1056258F60A7C

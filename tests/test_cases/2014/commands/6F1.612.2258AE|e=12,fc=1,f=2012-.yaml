@@ -4,11 +4,8 @@ test_cases:
     X6_PERIOD_DUR_AIR_MASS: 0
   response: 612F1056258AE0000
 - expected_values:
-    X6_PERIOD_DUR_AIR_MASS: 0.1139
-  response: 612F1056258AE0473
+    X6_PERIOD_DUR_AIR_MASS: 0.2015
+  response: 612F1056258AE07DF
 - expected_values:
-    X6_PERIOD_DUR_AIR_MASS: 0.2008
-  response: 612F1056258AE07D8
-- expected_values:
-    X6_PERIOD_DUR_AIR_MASS: 0.2222
-  response: 612F1056258AE08AE
+    X6_PERIOD_DUR_AIR_MASS: 0.3614
+  response: 612F1056258AE0E1E

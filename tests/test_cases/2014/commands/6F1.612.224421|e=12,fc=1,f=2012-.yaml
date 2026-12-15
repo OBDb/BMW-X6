@@ -4,8 +4,8 @@ test_cases:
     X6_OIL_P_REGULATOR_P: 0
   response: 612F1056244210000
 - expected_values:
-    X6_OIL_P_REGULATOR_P: -0.06571
-  response: 612F105624421F797
+    X6_OIL_P_REGULATOR_P: 0.01425
+  response: 612F10562442101D3
 - expected_values:
-    X6_OIL_P_REGULATOR_P: -0.04447
-  response: 612F105624421FA4F
+    X6_OIL_P_REGULATOR_P: -0.00369
+  response: 612F105624421FF87

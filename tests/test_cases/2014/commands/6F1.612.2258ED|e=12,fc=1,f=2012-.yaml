@@ -4,6 +4,9 @@ test_cases:
     X6_CURRENT_CONS_ELEC: 0
   response: 612F1046258ED00
 - expected_values:
+    X6_CURRENT_CONS_ELEC: 0.5
+  response: 612F1046258ED01
+- expected_values:
     X6_CURRENT_CONS_ELEC: 1
   response: 612F1046258ED02
 - expected_values:

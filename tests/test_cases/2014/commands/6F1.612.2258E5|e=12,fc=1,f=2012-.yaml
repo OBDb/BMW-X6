@@ -7,8 +7,5 @@ test_cases:
     X6_FILTERED_SPARK_1: 1.015
   response: 612F1056258E503F7
 - expected_values:
-    X6_FILTERED_SPARK_1: 1.114
-  response: 612F1056258E5045A
-- expected_values:
-    X6_FILTERED_SPARK_1: 1.233
-  response: 612F1056258E504D1
+    X6_FILTERED_SPARK_1: 1.027
+  response: 612F1056258E50403

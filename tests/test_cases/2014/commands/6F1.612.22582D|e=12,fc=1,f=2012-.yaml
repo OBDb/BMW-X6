@@ -1,5 +1,11 @@
 command_id: 6F1.612.22582D|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    X6_CORR_WIDE_RANGE_V: 0.01074
+  response: 612F10562582D0016
+- expected_values:
+    X6_CORR_WIDE_RANGE_V: 0.0127
+  response: 612F10562582D001A
+- expected_values:
     X6_CORR_WIDE_RANGE_V: 0.01367
   response: 612F10562582D001C

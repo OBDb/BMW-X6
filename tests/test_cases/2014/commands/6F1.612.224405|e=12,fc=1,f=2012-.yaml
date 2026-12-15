@@ -4,11 +4,5 @@ test_cases:
     X6_SENS_RAW_OIL_LEVEL: 0
   response: 612F1056244050000
 - expected_values:
-    X6_SENS_RAW_OIL_LEVEL: 170
-  response: 612F10562440500AA
-- expected_values:
-    X6_SENS_RAW_OIL_LEVEL: 182
-  response: 612F10562440500B6
-- expected_values:
-    X6_SENS_RAW_OIL_LEVEL: 186
-  response: 612F10562440500BA
+    X6_SENS_RAW_OIL_LEVEL: 199
+  response: 612F10562440500C7

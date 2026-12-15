@@ -4,11 +4,5 @@ test_cases:
     X6_EXH_CAM_POS: 0
   response: 612F1056245070000
 - expected_values:
-    X6_EXH_CAM_POS: 273.3
-  response: 612F1056245070AAD
-- expected_values:
-    X6_EXH_CAM_POS: 298.8
-  response: 612F1056245070BAC
-- expected_values:
-    X6_EXH_CAM_POS: 624.5
-  response: 612F1056245071865
+    X6_EXH_CAM_POS: 664
+  response: 612F10562450719F0

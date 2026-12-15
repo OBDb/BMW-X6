@@ -4,8 +4,20 @@ test_cases:
     X6_ELEC_WATER_PMP_TGT: 0
   response: 612F10462430800
 - expected_values:
+    X6_ELEC_WATER_PMP_TGT: 48
+  response: 612F10462430830
+- expected_values:
+    X6_ELEC_WATER_PMP_TGT: 61
+  response: 612F1046243083D
+- expected_values:
+    X6_ELEC_WATER_PMP_TGT: 63
+  response: 612F1046243083F
+- expected_values:
     X6_ELEC_WATER_PMP_TGT: 69
   response: 612F10462430845
+- expected_values:
+    X6_ELEC_WATER_PMP_TGT: 71
+  response: 612F10462430847
 - expected_values:
     X6_ELEC_WATER_PMP_TGT: 84
   response: 612F10462430854

@@ -4,5 +4,29 @@ test_cases:
     X6_OIL_P_REGULATOR_I: 0
   response: 612F1056244220000
 - expected_values:
+    X6_OIL_P_REGULATOR_I: -0.3
+  response: 612F105624422D99A
+- expected_values:
+    X6_OIL_P_REGULATOR_I: -0.29383
+  response: 612F105624422DA64
+- expected_values:
+    X6_OIL_P_REGULATOR_I: -0.28663
+  response: 612F105624422DB50
+- expected_values:
+    X6_OIL_P_REGULATOR_I: -0.27525
+  response: 612F105624422DCC5
+- expected_values:
+    X6_OIL_P_REGULATOR_I: -0.23106
+  response: 612F105624422E26D
+- expected_values:
+    X6_OIL_P_REGULATOR_I: -0.22568
+  response: 612F105624422E31D
+- expected_values:
+    X6_OIL_P_REGULATOR_I: -0.1904
+  response: 612F105624422E7A1
+- expected_values:
     X6_OIL_P_REGULATOR_I: -0.16581
   response: 612F105624422EAC7
+- expected_values:
+    X6_OIL_P_REGULATOR_I: -0.04846
+  response: 612F105624422F9CC

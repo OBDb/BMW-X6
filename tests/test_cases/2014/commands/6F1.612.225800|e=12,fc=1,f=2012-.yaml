@@ -1,5 +1,11 @@
 command_id: 6F1.612.225800|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    X6_TIME_CNT_END_START: 37
+  response: 612F1056258000172
+- expected_values:
+    X6_TIME_CNT_END_START: 39.5
+  response: 612F105625800018B
+- expected_values:
     X6_TIME_CNT_END_START: 1334.6
   response: 612F1056258003422

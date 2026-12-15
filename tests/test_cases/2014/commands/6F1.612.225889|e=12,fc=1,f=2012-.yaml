@@ -4,11 +4,8 @@ test_cases:
     X6_LAMBDA_ACT: 0
   response: 612F1056258890000
 - expected_values:
-    X6_LAMBDA_ACT: 1.00903
-  response: 612F1056258891025
+    X6_LAMBDA_ACT: 0.99683
+  response: 612F1056258890FF3
 - expected_values:
-    X6_LAMBDA_ACT: 1.01245
-  response: 612F1056258891033
-- expected_values:
-    X6_LAMBDA_ACT: 1.01782
-  response: 612F1056258891049
+    X6_LAMBDA_ACT: 1.00073
+  response: 612F1056258891003

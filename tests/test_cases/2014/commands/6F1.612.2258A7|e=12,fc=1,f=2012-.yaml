@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     X6_SHUTDOWN_TIME_REL: 2
   response: 612F1056258A70002
+- expected_values:
+    X6_SHUTDOWN_TIME_REL: 19
+  response: 612F1056258A70013
+- expected_values:
+    X6_SHUTDOWN_TIME_REL: 53
+  response: 612F1056258A70035

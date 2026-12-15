@@ -4,8 +4,8 @@ test_cases:
     X6_INLET_VLV_OPENING: 0
   response: 612F10562581A0000
 - expected_values:
-    X6_INLET_VLV_OPENING: -42.91406
-  response: 612F10562581AEA8B
-- expected_values:
     X6_INLET_VLV_OPENING: -20.13281
   response: 612F10562581AF5EF
+- expected_values:
+    X6_INLET_VLV_OPENING: -16.72656
+  response: 612F10562581AF7A3

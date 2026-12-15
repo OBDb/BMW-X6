@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     X6_BAT_V: 14.0358
   response: 612F10462581595
+- expected_values:
+    X6_BAT_V: 14.7894
+  response: 612F1046258159D
+- expected_values:
+    X6_BAT_V: 14.8836
+  response: 612F1046258159E
+- expected_values:
+    X6_BAT_V: 15.1662
+  response: 612F104625815A1
+- expected_values:
+    X6_BAT_V: 15.2604
+  response: 612F104625815A2

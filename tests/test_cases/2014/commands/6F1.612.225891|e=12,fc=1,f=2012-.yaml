@@ -4,11 +4,8 @@ test_cases:
     X6_CLU_MOTOR_TQ_ACT: 0
   response: 612F1056258910000
 - expected_values:
-    X6_CLU_MOTOR_TQ_ACT: 3
-  response: 612F1056258910006
+    X6_CLU_MOTOR_TQ_ACT: 239.5
+  response: 612F10562589101DF
 - expected_values:
-    X6_CLU_MOTOR_TQ_ACT: 33.5
-  response: 612F1056258910043
-- expected_values:
-    X6_CLU_MOTOR_TQ_ACT: -38.5
-  response: 612F105625891FFB3
+    X6_CLU_MOTOR_TQ_ACT: -53
+  response: 612F105625891FF96

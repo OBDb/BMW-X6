@@ -4,5 +4,8 @@ test_cases:
     X6_REL_LEVEL_ENG_OIL: 69
   response: 612F10462586645
 - expected_values:
+    X6_REL_LEVEL_ENG_OIL: 121
+  response: 612F10462586679
+- expected_values:
     X6_REL_LEVEL_ENG_OIL: 124
   response: 612F1046258667C

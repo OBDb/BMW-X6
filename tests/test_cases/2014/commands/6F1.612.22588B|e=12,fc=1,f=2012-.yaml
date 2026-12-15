@@ -4,5 +4,8 @@ test_cases:
     X6_TIME_AFTER_START: 0
   response: 612F10562588B0000
 - expected_values:
+    X6_TIME_AFTER_START: 174.07
+  response: 612F10562588B43FF
+- expected_values:
     X6_TIME_AFTER_START: 655
   response: 612F10562588BFFFF

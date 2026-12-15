@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     X6_ENG_T_REFERENCE: 62.25
   response: 612F10462587E93
+- expected_values:
+    X6_ENG_T_REFERENCE: 63
+  response: 612F10462587E94
+- expected_values:
+    X6_ENG_T_REFERENCE: 63.75
+  response: 612F10462587E95
+- expected_values:
+    X6_ENG_T_REFERENCE: 64.5
+  response: 612F10462587E96
+- expected_values:
+    X6_ENG_T_REFERENCE: 66.75
+  response: 612F10462587E99
+- expected_values:
+    X6_ENG_T_REFERENCE: 68.25
+  response: 612F10462587E9B
+- expected_values:
+    X6_ENG_T_REFERENCE: 69
+  response: 612F10462587E9C

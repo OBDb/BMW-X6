@@ -4,11 +4,5 @@ test_cases:
     X6_THROTTLE_VLV_ANG: 0
   response: 612F1056246000000
 - expected_values:
-    X6_THROTTLE_VLV_ANG: 5.34668
-  response: 612F10562460000DB
-- expected_values:
-    X6_THROTTLE_VLV_ANG: 7.15332
-  response: 612F1056246000125
-- expected_values:
-    X6_THROTTLE_VLV_ANG: 7.25098
-  response: 612F1056246000129
+    X6_THROTTLE_VLV_ANG: 36.76758
+  response: 612F10562460005E2

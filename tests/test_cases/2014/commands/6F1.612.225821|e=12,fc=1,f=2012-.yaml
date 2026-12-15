@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     X6_CTRL_UNIT_T: 50.25
   response: 612F10462582183
+- expected_values:
+    X6_CTRL_UNIT_T: 59.25
+  response: 612F1046258218F
+- expected_values:
+    X6_CTRL_UNIT_T: 60
+  response: 612F10462582190
+- expected_values:
+    X6_CTRL_UNIT_T: 60.75
+  response: 612F10462582191
+- expected_values:
+    X6_CTRL_UNIT_T: 61.5
+  response: 612F10462582192

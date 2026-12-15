@@ -4,11 +4,5 @@ test_cases:
     X6_PROBE_V_BEFORE_CAT: 1.23535
   response: 612F10562584500FD
 - expected_values:
-    X6_PROBE_V_BEFORE_CAT: 1.4209
-  response: 612F1056258450123
-- expected_values:
-    X6_PROBE_V_BEFORE_CAT: 1.48926
-  response: 612F1056258450131
-- expected_values:
-    X6_PROBE_V_BEFORE_CAT: 1.49414
-  response: 612F1056258450132
+    X6_PROBE_V_BEFORE_CAT: 1.39648
+  response: 612F105625845011E

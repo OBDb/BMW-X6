@@ -4,8 +4,8 @@ test_cases:
     X6_TQ_LOSS_MONITORING: 0
   response: 612F1056258CC0000
 - expected_values:
-    X6_TQ_LOSS_MONITORING: 4.26636
-  response: 612F1056258CC0576
+    X6_TQ_LOSS_MONITORING: 7.71484
+  response: 612F1056258CC09E0
 - expected_values:
     X6_TQ_LOSS_MONITORING: 25.36011
   response: 612F1056258CC2076
