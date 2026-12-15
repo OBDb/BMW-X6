@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258AE|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_PERIOD_DUR_AIR_MASS: 0
+  response: 612F1056258AE0000
+- expected_values:
+    X6_PERIOD_DUR_AIR_MASS: 0.1139
+  response: 612F1056258AE0473
+- expected_values:
+    X6_PERIOD_DUR_AIR_MASS: 0.2008
+  response: 612F1056258AE07D8
+- expected_values:
+    X6_PERIOD_DUR_AIR_MASS: 0.2222
+  response: 612F1056258AE08AE

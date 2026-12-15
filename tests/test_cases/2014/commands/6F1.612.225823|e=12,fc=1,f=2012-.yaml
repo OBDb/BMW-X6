@@ -1,0 +1,11 @@
+command_id: 6F1.612.225823|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_SHUTDOWN_TIME: 45
+  response: 612F105625823002D
+- expected_values:
+    X6_SHUTDOWN_TIME: 99
+  response: 612F1056258230063
+- expected_values:
+    X6_SHUTDOWN_TIME: 201
+  response: 612F10562582300C9

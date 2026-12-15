@@ -1,0 +1,5 @@
+command_id: 6F1.612.224501|e=12,fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    X6_INTEGRATED_OFFSET: -0.107
+  response: 612F105624501FF95

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22581C|e=12,fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    X6_EXH_VLV_CLOSING_ANG: 0
+  response: 612F10562581C0000
+- expected_values:
+    X6_EXH_VLV_CLOSING_ANG: 2.65625
+  response: 612F10562581C0154
+- expected_values:
+    X6_EXH_VLV_CLOSING_ANG: 15.11719
+  response: 612F10562581C078F

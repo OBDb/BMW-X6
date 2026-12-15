@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258F2|e=12,fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    X6_DUTY_QTY_CTRL_VLV: 0
+  response: 612F1056258F20000

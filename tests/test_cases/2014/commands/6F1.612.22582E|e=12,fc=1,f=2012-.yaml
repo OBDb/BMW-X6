@@ -1,0 +1,14 @@
+command_id: 6F1.612.22582E|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_MODELED_TRANS_OIL_T: 97.47
+  response: 612F10562582E2613
+- expected_values:
+    X6_MODELED_TRANS_OIL_T: 98.25
+  response: 612F10562582E2661
+- expected_values:
+    X6_MODELED_TRANS_OIL_T: 99.16
+  response: 612F10562582E26BC
+- expected_values:
+    X6_MODELED_TRANS_OIL_T: -48
+  response: 612F10562582EED40

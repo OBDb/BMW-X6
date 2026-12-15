@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258A4|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_NUM_RECOGNIZED_VVT: 31
+  response: 612F1056258A4001F

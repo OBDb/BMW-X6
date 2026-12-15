@@ -1,0 +1,14 @@
+command_id: 6F1.612.22582B|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_TQ_CONS_CONV_VIA_CAN: 0
+  response: 612F10562582B0000
+- expected_values:
+    X6_TQ_CONS_CONV_VIA_CAN: 0.19531
+  response: 612F10562582B0080
+- expected_values:
+    X6_TQ_CONS_CONV_VIA_CAN: 1.17188
+  response: 612F10562582B0300
+- expected_values:
+    X6_TQ_CONS_CONV_VIA_CAN: 2.24609
+  response: 612F10562582B05C0

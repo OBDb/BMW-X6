@@ -1,0 +1,11 @@
+command_id: 6F1.612.224306|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_CONFIRMED_TGT_SPD: 0
+  response: 612F10462430600
+- expected_values:
+    X6_CONFIRMED_TGT_SPD: 69
+  response: 612F10462430645
+- expected_values:
+    X6_CONFIRMED_TGT_SPD: 90
+  response: 612F1046243065A

@@ -1,0 +1,11 @@
+command_id: 6F1.612.224308|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_ELEC_WATER_PMP_TGT: 0
+  response: 612F10462430800
+- expected_values:
+    X6_ELEC_WATER_PMP_TGT: 69
+  response: 612F10462430845
+- expected_values:
+    X6_ELEC_WATER_PMP_TGT: 84
+  response: 612F10462430854
