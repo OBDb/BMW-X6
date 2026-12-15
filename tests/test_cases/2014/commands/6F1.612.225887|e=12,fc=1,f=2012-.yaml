@@ -1,0 +1,8 @@
+command_id: 6F1.612.225887|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_DEGREE_UTILIZATION_1: 0
+  response: 612F1056258870000
+- expected_values:
+    X6_DEGREE_UTILIZATION_1: 38.76
+  response: 612F1056258871E48

@@ -1,0 +1,17 @@
+command_id: 6F1.612.22460C|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_BAT_V_RECORDED: 12.56374
+  response: 612F10562460C0217
+- expected_values:
+    X6_BAT_V_RECORDED: 12.61071
+  response: 612F10562460C0219
+- expected_values:
+    X6_BAT_V_RECORDED: 12.84555
+  response: 612F10562460C0223
+- expected_values:
+    X6_BAT_V_RECORDED: 13.15084
+  response: 612F10562460C0230
+- expected_values:
+    X6_BAT_V_RECORDED: 14.01973
+  response: 612F10562460C0255

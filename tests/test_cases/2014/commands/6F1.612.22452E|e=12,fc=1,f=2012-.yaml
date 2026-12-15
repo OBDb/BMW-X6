@@ -1,0 +1,11 @@
+command_id: 6F1.612.22452E|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_ACT_INT_SPREAD: 0
+  response: 612F10562452E0000
+- expected_values:
+    X6_ACT_INT_SPREAD: 100.4
+  response: 612F10562452E03EC
+- expected_values:
+    X6_ACT_INT_SPREAD: 104
+  response: 612F10562452E0410

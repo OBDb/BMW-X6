@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258CC|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_TQ_LOSS_MONITORING: 0
+  response: 612F1056258CC0000
+- expected_values:
+    X6_TQ_LOSS_MONITORING: 4.26636
+  response: 612F1056258CC0576
+- expected_values:
+    X6_TQ_LOSS_MONITORING: 25.36011
+  response: 612F1056258CC2076

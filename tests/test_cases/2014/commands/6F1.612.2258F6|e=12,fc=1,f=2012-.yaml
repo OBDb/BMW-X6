@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258F6|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_TGT_V_VVT_POS: 0
+  response: 612F1056258F60000
+- expected_values:
+    X6_TGT_V_VVT_POS: 0.63203
+  response: 612F1056258F60329
+- expected_values:
+    X6_TGT_V_VVT_POS: 0.94531
+  response: 612F1056258F604BA
