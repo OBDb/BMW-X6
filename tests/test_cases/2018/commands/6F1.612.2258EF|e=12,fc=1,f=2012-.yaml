@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258EF|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_FILTERED_RAIL_P_ACT: 123.36
+  response: 612F1056258EF6060
+- expected_values:
+    X6_FILTERED_RAIL_P_ACT: 135.015
+  response: 612F1056258EF697B
+- expected_values:
+    X6_FILTERED_RAIL_P_ACT: 149.345
+  response: 612F1056258EF74AD

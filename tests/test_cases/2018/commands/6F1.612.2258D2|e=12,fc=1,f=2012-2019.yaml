@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258D2|e=12,fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    X6_AIR_DAMPER_TGT_POS_DEGREES: 102.90196
+  response: 612F1046258D2CD

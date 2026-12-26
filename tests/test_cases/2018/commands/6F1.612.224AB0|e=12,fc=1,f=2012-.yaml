@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AB0|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_BOOST_P_TGT: 98.59766
+  response: 612F105624AB06299
+- expected_values:
+    X6_BOOST_P_TGT: 98.85938
+  response: 612F105624AB062DC
