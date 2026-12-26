@@ -1,0 +1,5 @@
+command_id: 6F1.612.224408|e=12,fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    X6_OIL_T_UNFILTERED: 106.2
+  response: 612F1056244080426
