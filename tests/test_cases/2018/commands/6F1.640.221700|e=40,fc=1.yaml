@@ -28,10 +28,10 @@ test_cases:
     640F110076217000001
     640F121DD96FFFFFFFF
 - expected_values:
-    X6_ODO_2: 122305
+    X6_ODO_2: 122356
   response: |-
     640F110076217000001
-    640F121DDC1FFFFFFFF
+    640F121DDF4FFFFFFFF
 - expected_values:
     X6_ODO_2: 154131
   response: |-
