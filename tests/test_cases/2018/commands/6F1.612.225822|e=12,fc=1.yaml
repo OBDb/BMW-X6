@@ -1,0 +1,8 @@
+command_id: 6F1.612.225822|e=12,fc=1
+test_cases:
+- expected_values:
+    X6_OIL_TEMP_V2: 99
+  response: 612F1046258229F
+- expected_values:
+    X6_OIL_TEMP_V2: 107
+  response: 612F104625822A7

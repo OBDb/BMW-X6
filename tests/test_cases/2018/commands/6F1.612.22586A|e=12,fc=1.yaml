@@ -1,0 +1,14 @@
+command_id: 6F1.612.22586A|e=12,fc=1
+test_cases:
+- expected_values:
+    X6_BATTERY_V: 30
+  response: 612F10562586A6F34
+- expected_values:
+    X6_BATTERY_V: 30
+  response: 612F10562586A6F38
+- expected_values:
+    X6_BATTERY_V: 30
+  response: 612F10562586A6F48
+- expected_values:
+    X6_BATTERY_V: 30
+  response: 612F10562586A6F4C

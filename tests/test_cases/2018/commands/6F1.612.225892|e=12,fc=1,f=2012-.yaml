@@ -1,0 +1,8 @@
+command_id: 6F1.612.225892|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_AMBIENT_MINUS_BRAKE_P: 95.11719
+  response: 612F1056258925F1E
+- expected_values:
+    X6_AMBIENT_MINUS_BRAKE_P: 95.25
+  response: 612F1056258925F40

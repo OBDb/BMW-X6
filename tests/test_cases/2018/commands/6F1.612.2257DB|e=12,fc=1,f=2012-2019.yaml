@@ -1,0 +1,8 @@
+command_id: 6F1.612.2257DB|e=12,fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    X6_TGT_INT_MANIFOLD_P: 93.6
+  response: 612F1056257DB1D40
+- expected_values:
+    X6_TGT_INT_MANIFOLD_P: 98.8625
+  response: 612F1056257DB1EE5

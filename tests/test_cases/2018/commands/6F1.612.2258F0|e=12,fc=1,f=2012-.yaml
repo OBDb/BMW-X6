@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258F0|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_UNFILTERED_RAIL_P_ACT_ABS: 123.665
+  response: 612F1056258F0609D
+- expected_values:
+    X6_UNFILTERED_RAIL_P_ACT_ABS: 135.015
+  response: 612F1056258F0697B
+- expected_values:
+    X6_UNFILTERED_RAIL_P_ACT_ABS: 149.345
+  response: 612F1056258F074AD

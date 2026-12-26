@@ -1,0 +1,8 @@
+command_id: 6F1.612.225816|e=12,fc=1
+test_cases:
+- expected_values:
+    X6_LAMBDA_SETPOINT: 1
+  response: 612F1056258161000
+- expected_values:
+    X6_LAMBDA_SETPOINT: 1.00146
+  response: 612F1056258161006

@@ -1,0 +1,8 @@
+command_id: 6F1.612.22480E|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_QUALITY_LONGITUDINAL: 2
+  response: 612F10462480E02
+- expected_values:
+    X6_QUALITY_LONGITUDINAL: 10
+  response: 612F10462480E0A

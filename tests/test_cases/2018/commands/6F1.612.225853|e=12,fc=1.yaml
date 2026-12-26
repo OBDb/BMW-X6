@@ -1,0 +1,14 @@
+command_id: 6F1.612.225853|e=12,fc=1
+test_cases:
+- expected_values:
+    X6_IBS_VOLTAGE: 13.118
+  response: 612F105625853333E
+- expected_values:
+    X6_IBS_VOLTAGE: 13.122
+  response: 612F1056258533342
+- expected_values:
+    X6_IBS_VOLTAGE: 13.123
+  response: 612F1056258533343
+- expected_values:
+    X6_IBS_VOLTAGE: 13.157
+  response: 612F1056258533365

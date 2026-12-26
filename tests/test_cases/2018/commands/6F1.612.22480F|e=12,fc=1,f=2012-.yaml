@@ -1,0 +1,5 @@
+command_id: 6F1.612.22480F|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    X6_QUALITY_ROAD_SLOPE: 14
+  response: 612F10462480F0E
