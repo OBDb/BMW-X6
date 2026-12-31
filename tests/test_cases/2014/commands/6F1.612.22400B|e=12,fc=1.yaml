@@ -25,6 +25,12 @@ test_cases:
     612F12100EF00100080
     612F12200000008FFFF
 - expected_values:
+    X6_LAMBDA: 0.48
+  response: |-
+    612F1101162400B0100
+    612F12100FD00300095
+    612F12200000008FFFF
+- expected_values:
     X6_LAMBDA: 0.16
   response: |-
     612F1101162400B010E
@@ -35,12 +41,6 @@ test_cases:
   response: |-
     612F1101162400B01FE
     612F12101FC00C00081
-    612F12200000008FFFF
-- expected_values:
-    X6_LAMBDA: 1.44
-  response: |-
-    612F1101162400B0200
-    612F121020000900080
     612F12200000008FFFF
 - expected_values:
     X6_LAMBDA: 0.48
